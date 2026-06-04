@@ -1,0 +1,74 @@
+body {
+    background-color: black;
+    font-family: Arial;
+    color: yellow;
+}
+
+.container {
+    width: 600px;
+    margin: 80px auto;
+    padding: 20px;
+    border: 2px solid yellow;
+    border-radius: 15px;
+    box-shadow: 0 0 20px yellow;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ✅ FIXED HEADER */
+.header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    padding: 10px;
+    border-bottom: 2px solid yellow;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ✅ TASK ROW */
+.task {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    padding: 10px;
+    border-bottom: 1px solid yellow;
+    text-align: center;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* ✅ BUTTONS */
+button {
+    background: yellow;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: gold;
+}
+
+/* ✅ ADD SECTION SPACING */
+.add-section {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+}
+
+/* ✅ INPUT STYLING */
+input {
+    padding: 8px;
+    border: 1px solid yellow;
+    background: black;
+    color: yellow;
+    border-radius: 5px;
+}
